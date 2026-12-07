@@ -23,4 +23,14 @@ items:
     url: https://github.com/a-kazemi/sp-permission-analyzer
     tag: Community
     tagColor: important
+  - title: SharePoint Content Approval Report (PnP PowerShell)
+    description: Free read-only PnP PowerShell script that reports versioning, content approval and draft status for every document library on one site or a list of sites, as a CSV file. Changes nothing. MIT License.
+    url: https://ksj.lv/en/sharepoint-tools/library-content-approval-report/
+    tag: Free
+    tagColor: success
+  - title: SharePoint Link Cleaner
+    description: Free browser tool that turns a long SharePoint address into a short direct link to the same folder or file. Runs in your browser, nothing is uploaded.
+    url: https://ksj.lv/en/sharepoint-tools/clean-sharepoint-link/
+    tag: Free
+    tagColor: success
 ---
