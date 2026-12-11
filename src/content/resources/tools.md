@@ -23,4 +23,9 @@ items:
     url: https://github.com/a-kazemi/sp-permission-analyzer
     tag: Community
     tagColor: important
+  - title: Ruta Clara
+    description: Free preliminary SharePoint and OneDrive path review in the browser, with local processing and downloadable HTML findings. Created by Ahromanin; no tenant connection or file changes.
+    url: https://ruta-clara-path-check.adrianromanin.chatgpt.site
+    tag: Free
+    tagColor: success
 ---
