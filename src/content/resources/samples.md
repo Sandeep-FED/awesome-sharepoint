@@ -13,4 +13,9 @@ items:
     url: https://pnp.github.io/sp-dev-fx-webparts/
     tag: Community
     tagColor: important
+  - title: Personal SharePoint Quick Links
+    description: MIT-licensed SPFx web parts by Dmytro Poliak that combine a shared link catalogue with personal homepage shortcuts and a page-level save button.
+    url: https://github.com/0DmytroPoliak0/sharepoint-my-favorites-solution
+    tag: Free
+    tagColor: success
 ---
