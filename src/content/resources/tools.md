@@ -23,4 +23,9 @@ items:
     url: https://github.com/a-kazemi/sp-permission-analyzer
     tag: Community
     tagColor: important
+  - title: SharePoint destination ID check
+    description: Check an SPMT ItemReport.csv for source files that share a destination item ID in one library. Runs locally in the browser. By Robert Hampton.
+    url: https://robbzzilla.github.io/mailbox-evidence-checker-demo/sharepoint-id-check.html
+    tag: Free
+    tagColor: success
 ---
